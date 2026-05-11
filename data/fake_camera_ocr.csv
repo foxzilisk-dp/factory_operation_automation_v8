@@ -1,0 +1,6 @@
+image_name,part_no,lot,serial,qr_status,case_name
+label_pass.png,PCB-A,LOT01,SN0001,OK,Correct Label
+label_wrong_lot.png,PCB-A,BAD01,SN0002,OK,Wrong Lot
+label_bad_serial.png,PCB-B,LOT02,XX0003,OK,Wrong Serial Format
+label_missing_qr.png,PCB-C,LOT03,SN0004,MISSING,Missing QR
+label_duplicate.png,PCB-A,LOT01,SN0001,OK,Duplicate Serial
